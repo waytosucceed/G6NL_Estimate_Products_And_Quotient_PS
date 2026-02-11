@@ -1,0 +1,227 @@
+{
+  "heading": "G6_Estimate Products And Quotient Of Whole Numbers",
+  "topics": [
+    {
+        "heading": "Estimate Products And Quotient Of Whole Numbers",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is the estimated product of 53 × 68?<br> Round both numbers to the nearest ten."],
+    "options": [
+      { "text": "2,500" },
+      { "text": "3,000" },
+      { "text": "3,500" },
+      { "text": "4,000" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["What is the estimated product of 127 × 84?<br> Round 127 to the nearest hundred and 84 to the nearest ten."],
+    "options": [
+      { "text": "8,000" },
+      { "text": "10,000" },
+      { "text": "12,000" },
+      { "text": "15,000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["A car factory produces 1,387 cars in a month.<br> Estimate how many cars they produce in half a year by rounding 1,387 to the nearest thousand."],
+    "options": [
+      { "text": "4,000" },
+      { "text": "6,000" },
+      { "text": "8,000" },
+      { "text": "10,000" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["A store sells 345 packs of juice every day. About how many packs are sold in 29 days?"],
+    "options": [
+      { "text": "10,000" },
+      { "text": "12,000" },
+      { "text": "10,500" },
+      { "text": "12,500" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["A farmer collects 768 oranges from each tree. He has 94 trees. Estimate the total number of oranges he collects."],
+    "options": [
+      { "text": "60,000" },
+      { "text": "65,000" },
+      { "text": "72,000" },
+      { "text": "75,000" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Emma thinks of a number. She multiplies it by 3 and rounds the result to the nearest 10. The answer is 30. What number could Emma have started with?"],
+    "options": [
+      { "text": "7" },
+      { "text": "8" },
+      { "text": "9" },
+      { "text": "12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["Liam picks a number, multiplies it by 5, and rounds the answer to the nearest 10. The result is 40. What number could Liam have chosen?"],
+    "options": [
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "5" },
+      { "text": "9" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Sophie thinks of a number, multiplies it by 6, and rounds the answer to the nearest 10. The result is 60. What number could Sophie have started with?"],
+    "options": [
+      { "text": "A) 9" },
+      { "text": "B) 10" },
+      { "text": "C) 11" },
+      { "text": "Both B and C" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["A bakery has 4,175 cookies to pack. Each box holds about 5 cookies. Estimate how many boxes they will need."],
+    "options": [
+      { "text": "700" },
+      { "text": "800" },
+      { "text": "1,000" },
+      { "text": "900" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["A farmer collected 7,852 apples and wants to pack them into crates of 49 apples each. About how many crates will he need?"],
+    "options": [
+      { "text": "100" },
+      { "text": "120" },
+      { "text": "150" },
+      { "text": "200" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["A library is sorting 9,416 books equally among 92 shelves. Estimate how many books go on each shelf."],
+    "options": [
+      { "text": "70" },
+      { "text": "80" },
+      { "text": "90" },
+      { "text": "100" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["A recycling center has 6,273 cans and wants to pack them into boxes of 58 cans. About how many boxes will they fill?"],
+    "options": [
+      { "text": "60" },
+      { "text": "90" },
+      { "text": "100" },
+      { "text": "110" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Estimate. Which sign makes the statement true?<br>4876 ÷ 3 ____ 1740"],
+    "options": [
+      { "text": ">"},
+      { "text": "<" },
+      { "text": "=" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["Estimate. Which sign makes the statement true?<br>7254 ÷ 6 ____ 1200"],
+    "options": [
+      { "text": ">"},
+      { "text": "<" },
+      { "text": "=" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Using front-end estimation, what is the sum of 7,482 + 2,619?"],
+    "options": [
+      { "text": "9,000" },
+      { "text": "10,000" },
+      { "text": "8,000" },
+      { "text": "7,000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": ["Using front-end estimation, estimate 3,951 + 4,708."],
+    "options": [
+      { "text": "8,000" },
+      { "text": "7,000" },
+      { "text": "9,000" },
+      { "text": "6,000" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Using front-end estimation, what is 8,643 − 3,217?"],
+    "options": [
+      { "text": "3,000" },
+      { "text": "4,000" },
+      { "text": "6,000" },
+      { "text": "5,000" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": ["Using front-end estimation, estimate 6,782 − 2,488.<br>Answer: ______"],
+    "input": [""],
+    "answer": ["4,000"]
+  },
+  {
+    "questionNo": 19,
+    "question": ["Using front-end estimation, estimate 456 × 68.<br>Answer: ______"],
+    "input": [""],
+    "answer": ["24,000"]
+  },
+  {
+    "questionNo": 20,
+    "question": ["Using front-end estimation, estimate 712 × 54.<br>Answer: ______"],
+    "input": [""],
+    "answer": ["35,000"]
+  },
+  {
+    "questionNo": 21,
+    "question": ["Using front-end estimation, estimate 9,841 ÷ 48.<br>Answer: ______"],
+    "input": [""],
+    "answer": ["225"]
+  },
+  {
+    "questionNo": 22,
+    "question": ["Using front-end estimation, estimate 6,632 ÷ 380.<br>Answer: ______"],
+    "input": [""],
+    "answer": ["20"]
+  }
+]
+
+
+      }
+  ]
+}
